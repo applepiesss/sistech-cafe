@@ -1,0 +1,40 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 57px - 80px);
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #F1E7DF;
+}
+
+.title {
+    font-size: 52px;
+    font-weight: bold;
+    color: #DFA29F;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    font-family: var(--font-lexend);
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #BC9091;
+    margin-bottom: 28px;
+}
+
+.btn {
+    text-decoration: none;
+    border: 1px solid #DFA29F;
+    color: #DFA29F;
+    padding: 8px 24px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background-color: #DFA29F;
+    color: white;
+}

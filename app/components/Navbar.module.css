@@ -1,0 +1,43 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 32px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #EAC7BB;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 15px;
+  color: #855552;
+  letter-spacing: 1px;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #855552;
+  font-size: 14px;
+}
+
+.links a:hover {
+  color: #BC9091;
+}
+
+.loginBtn {
+  background-color: #DFA29F;
+  color: white !important;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.loginBtn:hover {
+  background-color: #BC9091 !important;
+}
