@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sistech Cafe 
 
-## Getting Started
+**Nadia Aisyah Fazila**
 
-First, run the development server:
+A frontend project built as part of the SISTECH 2026 Portfolio Program Selection Task by RISTEK Fasilkom UI.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## About This Project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Sistech Cafe is a landing page for a fictional local coffee shop fully operated by women. This project was built using Next.js as an onboarding task.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## What I Built
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Level 0** — Set up a Next.js project from scratch
+- **Level 1** — Navbar with navigation links
+- **Level 2** — Hero section with title, subtitle, and CTA button
+- **Level 3** — Footer with social media icons
+- **Level 4** — Multi page routing (Menu, About Us, Promo, Login)
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js (App Router)
+- CSS Modules
+- Google Fonts (Lexend)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Reflections
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Working on this felt familiar in some ways, I've touched Next.js and React before, so the setup and routing weren't completely new to me. But what I noticed while doing this task was how much I actually enjoyed the frontend side of things. Tweaking the color palette, picking fonts, getting the layout to feel right. I kept going back to adjust things even when they were "good enough." That's probably the most honest thing I can say, frontend work doesn't feel like work to me in the same way backend does.
 
-## Deploy on Vercel
+## Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[🔗 Website](https://nadia-sistech-cafe.vercel.app/)
